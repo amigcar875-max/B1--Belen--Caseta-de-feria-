@@ -1,0 +1,1936 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260501111618B1UO43</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026050111161871JJ21</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value> Contruye tu caseta de feria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Dirección General de Formación del Profesorado e Innovación Educativa. Consejería de Educación y Deporte. Junta de Andalucía.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>En esta secuencia didáctica para alumnos de Tercero de Matemáticas de Educación Secundaria Obligatoria se vincula el proceso relacionado con la creación de una caseta de feria con la Geometría para el cálculo de áreas y perímetros de figuras planas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777626174595</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-momoo7n3-qgl0l9gwy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía docente de Construye tu caseta de Feria</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía docente de Construye tu caseta de Feria</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía docente de Construye tu caseta de Feria</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7n3-qgl0l9gwy</odePageId>
+      <odeBlockId>block-moirjlou-8qwsg8cw8</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n3-qgl0l9gwy</odePageId>
+          <odeBlockId>block-moirjlou-8qwsg8cw8</odeBlockId>
+          <odeIdeviceId>idevice-moirjlou-8b5pghtu9</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/CASETA DE FERIA.png" width="638" height="851" alt=""></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Vamos a diseñar nuestra caseta de feria.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Vamos a diseñar nuestra caseta de feria.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Vamos a diseñar nuestra caseta de feria.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Vamos a diseñar nuestra caseta de feria.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+      <odeBlockId>block-moirjlov-j4wovgtsa</odeBlockId>
+      <blockName>Introducción.</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+          <odeBlockId>block-moirjlov-j4wovgtsa</odeBlockId>
+          <odeIdeviceId>idevice-moirjlov-i70izjudw</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Imagina que llega la feria y tu grupo tiene la oportunidad de diseñar su propia caseta. No solo se trata de que sea bonita o tenga buena música… ¡también tiene que ser funcional, segura y bien organizada!</p>
+<p>¿Cuánto espacio necesitamos?<br>¿Cómo distribuimos las mesas para que quepa más gente?<br>¿Qué forma tendrá la caseta?<br>¿Podemos optimizar el espacio sin que resulte incómoda?</p>
+<p>Detrás de todas estas decisiones hay matemáticas: áreas, perímetros, proporciones, organización del espacio… En este reto os convertiréis en diseñadores y tendréis que tomar decisiones reales utilizando herramientas matemáticas.</p>
+<p>Trabajaréis en equipo para crear vuestra propia caseta, justificando cada elección: desde su forma hasta la distribución interior. Al final, presentaréis vuestro diseño como si fuerais auténticos arquitectos de feria.</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png"></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+      <odeBlockId>block-1777390170067-nj3s37p4n</odeBlockId>
+      <blockName>1. Hacemos la maqueta de una caseta de feria.</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+          <odeBlockId>block-1777390170067-nj3s37p4n</odeBlockId>
+          <odeIdeviceId>idevice-1777390170024-bji7vhv55</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Diseñar una maqueta</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Hay que hacer un buen diseño de nuestra caseta, con una portada bonita, divertida y que le guste al público.</p>
+
+<p><img src="{{context_path}}/content/resources/mceclip4.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Pensar en las superficies.</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Antes de diseñar, hay que organizar el espacio.</p>
+<p>Hay que pensar en las calles del recinto ferial, en la distribución del frontal de la caseta y en cómo organizar los espacios interiores.</p>
+<p><img src="{{context_path}}/content/resources/mceclip3.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Juntar todas las propuestas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Con las maquetas de todos los compañeros y compañeras, podéis hacer un modelo del recinto ferial para mostrarlo al resto de clases.</p>
+<p>&nbsp; <img src="{{context_path}}/content/resources/mceclip2.png">&nbsp;</p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+      <odeBlockId>block-1777390830014-npjjalbix</odeBlockId>
+      <blockName>2. Objetivos</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n5-qsjk0lndh</odePageId>
+          <odeBlockId>block-1777390830014-npjjalbix</odeBlockId>
+          <odeIdeviceId>idevice-1777390830008-2lop5f267</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo de este proyecto serás capaz de:</p>
+<p></p>
+<p>1. Trabajar en equipo para diseñar un modelo a escala de una caseta de feria.</p>
+<p></p>
+<p>2. Trabajar con figuras geométricas sencillas y sus propiedades principales.</p>
+<p></p>
+<p>3. Realizar diseños atractivos utilizando formas geométricas y poder hacer composiciones artísticas atractivas. </p>
+<p></p>
+<p>4. Utilizar las Matemáticas y la Geometría para comprender y analizar situaciones cotidianas como la organización y el diseño que intervienen en un recinto ferial.</p>
+<p></p>
+<p>5. Desarrollar un trabajo que podrá servir para colaborar activamente en la vida de tu localidad. En particular, en el diseño y organización de la feria que se celebra cada año.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777390830008-2lop5f267","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo de este proyecto serás capaz de:</p>\n<p></p>\n<p>1. Trabajar en equipo para diseñar un modelo a escala de una caseta de feria.</p>\n<p></p>\n<p>2. Trabajar con figuras geométricas sencillas y sus propiedades principales.</p>\n<p></p>\n<p>3. Realizar diseños atractivos utilizando formas geométricas y poder hacer composiciones artísticas atractivas. </p>\n<p></p>\n<p>4. Utilizar las Matemáticas y la Geometría para comprender y analizar situaciones cotidianas como la organización y el diseño que intervienen en un recinto ferial.</p>\n<p></p>\n<p>5. Desarrollar un trabajo que podrá servir para colaborar activamente en la vida de tu localidad. En particular, en el diseño y organización de la feria que se celebra cada año.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Mi caseta</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Mi caseta</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Mi caseta</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Mi caseta</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+      <odeBlockId>block-moirjlov-ijek9csjg</odeBlockId>
+      <blockName></blockName>
+      <iconName>ask</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+          <odeBlockId>block-moirjlov-ijek9csjg</odeBlockId>
+          <odeIdeviceId>idevice-moirjlov-ir0268a59</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>En este proyecto vais a sacar vuestro lado más creativo… pero con truco: ¡las mates van a ser vuestra mejor herramienta! 😏📐</p>
+<p>La Geometría no es solo cosas de clase: está en todo lo que os gusta, incluso en algo tan nuestro como las casetas del recinto ferial. Formas, medidas, espacios… todo tiene su porqué.</p>
+<p>Piensa en esto:<br>todos los artistas, diseñadores y arquitectos usan la Geometría para que sus ideas queden. Nada está puesto al azar.</p>
+<p>Así que ahora te toca a ti…<br>-&nbsp; ¿Te imaginas diseñar tu propia caseta de feria?<br>-&nbsp; ¿Cómo la harías para que sea bonita, cómoda y donde todo el mundo quiera estar?</p>
+<p>En este reto vais a convertiros en auténticos diseñadores: crearéis vuestra caseta desde cero, tomando decisiones como profesionales… pero con el poder de las matemáticas.</p>
+
+<p>Misión: diseñar la caseta más top del recinto combinando creatividad, trabajo en equipo… y mucha Geometría.</p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+      <odeBlockId>block-1777391582209-0arcweywr</odeBlockId>
+      <blockName>1. Organicemos el espacio.</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+          <odeBlockId>block-1777391582209-0arcweywr</odeBlockId>
+          <odeIdeviceId>idevice-1777391582202-jynx10g3g</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Organización de las calles</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>La siguiente imagen representa una calle del recinto ferial… y ojo, porque ahora esto está en vuestras manos.</p>
+<p>Tenemos que diseñarla bien: pensar en sus dimensiones, organizar el espacio y decidir cómo colocar las casetas para que todo encaje perfecto.</p>
+<p>Porque claro, montar una feria no es poner cosas “a lo loco”… aquí hay que pensar y planificar como auténticos profesionales.</p>
+<p>Normalmente, las casetas tienen forma rectangular (lo típico), pero…&nbsp; no todo siempre es tan fácil.<br>Más adelante descubriréis qué pasa cuando la caseta no tiene forma de rectángulo y qué hay que tener en cuenta en esos casos.&nbsp;</p>
+<p>Objetivo: organizar la calle del recinto como verdaderos diseñadores, usando la cabeza… y las mates.</p>
+<p><img src="{{context_path}}/content/resources/mceclip5.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">2. Nos organizamos</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Aquí sois un equipo pro. Cada persona tiene una misión clave para que vuestra caseta sea la más top del recinto:</p>
+<p><strong>&nbsp;Jefe/a de Obra</strong><br>Es quien dirige el diseño general. Se asegura de que la forma de la caseta tenga sentido y de que todo encaje.<br>Controla planos, medidas y que no haya “locuras geométricas”.</p>
+<p><strong>Responsable de Medidas</strong><br>El/la crack de los números. Calcula áreas, perímetros y comprueba que todo esté bien.<br>&nbsp;Si algo no cuadra… lo detecta al momento.</p>
+<p><strong>&nbsp;Planificador/a del Espacio</strong><br>Organiza el interior: pasillos, mesas, zonas…<br>Su misión es que la caseta sea cómoda y no parezca un laberinto imposible.</p>
+<p><strong>&nbsp;Director/a de Ambiente</strong><br>Se encarga del estilo y la experiencia: decoración, temática, distribución visual…<br>&nbsp;Hace que vuestra caseta tenga personalidad propia.</p>
+<p><strong>&nbsp;Representante del Equipo</strong><br>Da la cara por el grupo. Explica, defiende y vende vuestra caseta al resto.<br>Tiene que convencer de que vuestra es la mejor&nbsp;</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">La caseta típica</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>En la mayoría de las ocasiones, el frontal de una caseta de feria suele ser de la siguiente forma: una parte inferior rectangular y una parte superior triangular.</p>
+<p>En la parte inferior se sitúa al menos otro rectángulo con la puerta y de manera opcional alguna ventana:</p>
+<p><img src="{{context_path}}/content/resources/mceclip6.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">¿Superficie?</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Conociendo las dimensiones, calcula la superficie del frontal para poder hacer un diseño adecuado.&nbsp;</p>
+<p><img src="{{context_path}}/content/resources/mceclip7.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">¿Y si la parte superior es diferente?</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>También hay ocasiones en las que la parte superior es media circunferencia en lugar de un triángulo.<br>Calcula el área que tendría la portada de la caseta.</p>
+
+<p><img src="{{context_path}}/content/resources/mceclip8.png"></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+      <odeBlockId>block-1777392396788-xxoscnktk</odeBlockId>
+      <blockName>Problemas matemáticos</blockName>
+      <iconName>math</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+          <odeBlockId>block-1777392396788-xxoscnktk</odeBlockId>
+          <odeIdeviceId>idevice-1777392396785-fvihjuz0w</odeIdeviceId>
+          <odeIdeviceTypeName>mathproblems</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="mathproblems-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1777392396785-fvihjuz0w" data-evaluationb="false" data-evaluationid="0bb71a9a-841c-41bb-905d-27e1dc9a8e89"></div><div class="mathproblems-feedback-game js-hidden"></div><div class="mathproblems-instructions mathproblems-instructions"><p>Resuelve los siguientes problemas matemáticos.</p></div><div class="mathproblems-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%DF%F3%E6%FA%C2%E0%FD%F0%FE%F7%FF%E1%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%F1%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%C0%F7%E1%E7%F7%FE%E4%F7%B2%FE%FD%E1%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%E1%B2%E2%E0%FD%F0%FE%F7%FF%F3%E1%B2%FF%F3%E6%F7%FFs%E6%FB%F1%FD%E1%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FD%E2%E6%FB%FD%FC%E1%C0%F3%FF%F6%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%FF%FD%F6%F7%D0%FD%F3%E0%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%E3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%C9%E9%B0%FF%FB%FC%B0%A8%A3%BE%B0%FF%F3%EA%B0%A8%A7%A2%BE%B0%F6%F7%F1%FB%FF%F3%FE%E1%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%A0%A2%BE%B0%F6%F7%F4%FB%FC%F7%F6%C4%F3%E0%FB%F3%F0%FE%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%FB%FC%F5%B0%A8%B0%AE%E2%AC%D1%F3%FE%F1%E7%FE%F3%E0%B2%F7%FC%B2%FF%F7%E6%E0%FD%E1%B2%F1%E7%F3%F6%E0%F3%F6%FD%E1%B2%FE%F3%B2%E1%E7%E2%F7%E0%F4%FB%F1%FB%F7%B2%F6%F7%B2%E7%FC%B2%E6%E0%FBs%FC%F5%E7%FE%FD%B2%F1%FD%FC%B2%E7%FC%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%E9%A3%A2%EF%FF%B2%EB%B2%E7%FC%F3%B2%F3%FE%E6%E7%E0%F3%B2%F6%F7%B2%E9%A5%EF%FF%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F4%FD%E0%FF%E7%FE%F3%B0%A8%B0%E9%A3%A2%EF%B8%E9%A5%EF%BD%A0%B0%BE%B0%F6%FD%FF%F3%FB%FC%E1%B0%A8%F4%F3%FE%E1%F7%EF%BE%E9%B0%FF%FB%FC%B0%A8%A3%BE%B0%FF%F3%EA%B0%A8%A1%A2%BE%B0%F6%F7%F1%FB%FF%F3%FE%E1%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%AA%A2%BE%B0%F6%F7%F4%FB%FC%F7%F6%C4%F3%E0%FB%F3%F0%FE%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%FB%FC%F5%B0%A8%B0%AE%E2%AC%D1%F3%FE%F1%E7%FE%F3%E0%B2%F7%FC%B2%FF%F7%E6%E0%FD%E1%B2%F1%E7%F3%F6%E0%F3%F6%FD%E1%B2%FE%F3%B2%E1%E7%E2%F7%E0%F4%FB%F1%FB%F7%B2%F6%F7%B2%E7%FC%B2%F1%E7%F3%F6%E0%F3%F6%FD%B2%F1%FD%FC%B2%E7%FC%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%E9%A7%EF%FF%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F4%FD%E0%FF%E7%FE%F3%B0%A8%B0%E9%A7%EF%B8%E9%A7%EF%B0%BE%B0%F6%FD%FF%F3%FB%FC%E1%B0%A8%F4%F3%FE%E1%F7%EF%BE%E9%B0%FF%FB%FC%B0%A8%A3%BE%B0%FF%F3%EA%B0%A8%A1%A7%BE%B0%F6%F7%F1%FB%FF%F3%FE%E1%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%AA%A2%BE%B0%F6%F7%F4%FB%FC%F7%F6%C4%F3%E0%FB%F3%F0%FE%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%FB%FC%F5%B0%A8%B0%AE%E2%AC%D1%F3%FE%F1%E7%FE%F3%E0%B2%F7%FC%B2%FF%F7%E6%E0%FD%E1%B2%F1%E7%F3%F6%E0%F3%F6%FD%E1%B2%FE%F3%B2%E1%E7%E2%F7%E0%F4%FB%F1%FB%F7%B2%F6%F7%B2%E7%FC%B2%E0%F7%F1%E6s%FC%F5%E7%FE%FD%B2%F1%FD%FC%B2%E7%FC%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%E9%A3%A2%EF%FF%B2%EB%B2%E7%FC%F3%B2%F3%FE%E6%E7%E0%F3%B2%F6%F7%B2%E9%A1%EF%FF%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F4%FD%E0%FF%E7%FE%F3%B0%A8%B0%E9%A3%A2%EF%B8%E9%A1%EF%B0%BE%B0%F6%FD%FF%F3%FB%FC%E1%B0%A8%F4%F3%FE%E1%F7%EF%BE%E9%B0%FF%FB%FC%B0%A8%A3%BE%B0%FF%F3%EA%B0%A8%A1%A2%BE%B0%F6%F7%F1%FB%FF%F3%FE%E1%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%AA%A2%BE%B0%F6%F7%F4%FB%FC%F7%F6%C4%F3%E0%FB%F3%F0%FE%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%FB%FC%F5%B0%A8%B0%AE%E2%AC%D1%F3%FE%F1%E7%FE%F3%B2%F7%FE%B2s%E0%F7%F3%B2%F6%F7%B2%E7%FC%B2%E1%F7%FF%FB%F1%7F%E0%F1%E7%FE%FD%B2%F6%F7%B4%FC%F0%E1%E2%A9%B2%E9%A1%EF%FF%B2%F6%F7%B2%E0%F3%F6%FB%FD%BC%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F4%FD%E0%FF%E7%FE%F3%B0%A8%B0%BA%E9%CE%CE%E2%FB%EF%B8%E9%A1%EF%B8%E9%A1%EF%BB%BD%E9%A0%EF%B0%BE%B0%F6%FD%FF%F3%FB%FC%E1%B0%A8%F4%F3%FE%E1%F7%EF%CF%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E1%F1%FD%E0%FF%B0%A8%E9%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%EF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F7%E0%E0%FD%E0%D3%F0%E1%FD%FE%E7%E6%F7%B0%A8%A2%BE%B0%F7%E0%E0%FD%E0%C0%F7%FE%F3%E6%FB%E4%F7%B0%A8%A2%BE%B0%F7%E0%E0%FD%E0%C6%EB%E2%F7%B0%A8%A2%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A2%F0%F0%A5%A3%F3%AB%F3%BF%AA%A6%A3%F1%BF%A6%A3%F0%F0%BF%AB%A2%A7%F6%BF%A0%A5%F7%A3%F6%F1%AB%F3%AA%F7%AA%AB%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A5%A1%AB%A0%A1%AB%A4%A5%AA%A7%BF%F4%E4%FB%FA%F8%E7%E8%A2%E5%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%CB%FD%E7%DA%F3%E1%B0%A8%B0%C6%FB%F7%FC%F7%B2%B7%A3%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%A0%B2%F4%F3%FE%FE%FD%E1%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%F5%E1%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B03%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B2%FE%F3%E1%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%C2%E0%F7%E4%FB%FD%E7%E1%B0%A8%B0%D3%FC%E6%F7%E0%FB%FD%E0%B0%BE%B0%FF%E1%F5%DC%F7%EA%E6%B0%A8%B0%C1%FB%F5%E7%FB%F7%FC%E6%F7%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%DC%FD%E6%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%BC%BC%BC%B2%DE%F3%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%C1%FD%FE%E7%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%DF%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%F7%FE%B2%F8%E7%F7%F5%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%C0%F7%E6%E0%FD%F3%FE%FB%FF%F7%FC%E6%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C1%FB%FC%B2%FB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%DF%FD%E4%F7%DD%FC%F7%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%D6%E7%E2%FE%FB%F1%F3%E6%F7%D3%FC%E1%E5%F7%E0%B0%A8%B0%DC%FD%B2%E2%E7%F7%F6%F7%E1%B2%F6%F3%E0%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B2%E0%F7%E2%F7%E6%FB%F6%F3%E1%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C2%E0%FD%F0%FE%F7%FF%F3%E1%B2%FF%F3%E6%F7%FFs%E6%FB%F1%FD%E1%B0%EF%EF</div><div class="js-hidden mathproblems-LinkWordings" data-id="0"><p>Calcular en metros cuadrados la superficie de un triángulo con una base de {10}m y una altura de {7}m</p></div><div class="js-hidden mathproblems-LinkWordings" data-id="1"><p>Calcular en metros cuadrados la superficie de un cuadrado con una base de {5}m</p></div><div class="js-hidden mathproblems-LinkWordings" data-id="2"><p>Calcular en metros cuadrados la superficie de un rectángulo con una base de {10}m y una altura de {3}m</p></div><div class="js-hidden mathproblems-LinkWordings" data-id="3"><p>Calcula el área de un semicírculo de&nbsp; {3}m de radio.</p></div><div class="mathproblems-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+      <odeBlockId>block-1777393030311-j0uohkzlo</odeBlockId>
+      <blockName>¿Cómo surgió la Geometría?</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7n9-j4h2k5tdn</odePageId>
+          <odeBlockId>block-1777393030311-j0uohkzlo</odeBlockId>
+          <odeIdeviceId>idevice-1777393030309-h5wx8gv48</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aunque hoy la vemos en clase, la Geometría no nació en un libro… nació de problemas reales.</p>
+<p>Hace miles de años, en lugares como el antiguo Egipto Antiguo, la gente tenía un problema bastante serio: el río Nilo se desbordaba todos los años.</p>
+<p>¿Y qué pasaba?<br />Que borraba los límites de los terrenos. Nadie sabía dónde empezaba su parcela ni dónde terminaba la del vecino.</p>
+<p>Así que tuvieron que espabilar…<br />Necesitaban medir, dividir y organizar la tierra otra vez. Y ahí empezó todo.</p>
+<p> Usando cuerdas, estacas y mucha cabeza, comenzaron a crear las primeras ideas geométricas: medir distancias, formar ángulos, calcular superficies…</p>
+<p>Más adelante, civilizaciones como la de Grecia Antigua llevaron estas ideas a otro nivel.<br />Personas como Pitágoras o Euclides empezaron a estudiar la Geometría de forma más organizada, creando reglas y demostraciones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777393030309-h5wx8gv48","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aunque hoy la vemos en clase, la Geometría no nació en un libro… nació de problemas reales.</p>\n<p>Hace miles de años, en lugares como el antiguo Egipto Antiguo, la gente tenía un problema bastante serio: el río Nilo se desbordaba todos los años.</p>\n<p>¿Y qué pasaba?<br />Que borraba los límites de los terrenos. Nadie sabía dónde empezaba su parcela ni dónde terminaba la del vecino.</p>\n<p>Así que tuvieron que espabilar…<br />Necesitaban medir, dividir y organizar la tierra otra vez. Y ahí empezó todo.</p>\n<p> Usando cuerdas, estacas y mucha cabeza, comenzaron a crear las primeras ideas geométricas: medir distancias, formar ángulos, calcular superficies…</p>\n<p>Más adelante, civilizaciones como la de Grecia Antigua llevaron estas ideas a otro nivel.<br />Personas como Pitágoras o Euclides empezaron a estudiar la Geometría de forma más organizada, creando reglas y demostraciones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Mi entorno</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Mi entorno</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Mi entorno</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Mi entorno</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+      <odeBlockId>block-1777393237052-xe9hzuily</odeBlockId>
+      <blockName>1. Nuestro alrededor...</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+          <odeBlockId>block-1777393237052-xe9hzuily</odeBlockId>
+          <odeIdeviceId>idevice-1777393237051-wgftgq2r5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vais a convertiros en exploradores del recinto ferial. Vuestra misión será investigar diferentes diseños de casetas para inspiraros en vuestro propio proyecto.</p>
+<p>¿Qué tenéis que hacer?</p>
+<p>Observad varias casetas (en imágenes).<br />Fijaos bien en su forma: ¿son rectangulares? ¿hay alguna diferente?<br />Analizad cómo están organizadas: entradas, espacios, distribución…<br />Pensad: ¿qué os gusta? ¿qué cambiaríais?<br /></p>
+<p>En equipo, tendréis que:</p>
+<p>Elegir 2 casetas que os parezcan TOP.<br />Elegir 1 caseta que mejoraríais.<br />Explicar el porqué usando ideas geométricas (forma, tamaño, organización…)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777393237051-wgftgq2r5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vais a convertiros en exploradores del recinto ferial. Vuestra misión será investigar diferentes diseños de casetas para inspiraros en vuestro propio proyecto.</p>\n<p>¿Qué tenéis que hacer?</p>\n<p>Observad varias casetas (en imágenes).<br />Fijaos bien en su forma: ¿son rectangulares? ¿hay alguna diferente?<br />Analizad cómo están organizadas: entradas, espacios, distribución…<br />Pensad: ¿qué os gusta? ¿qué cambiaríais?<br /></p>\n<p>En equipo, tendréis que:</p>\n<p>Elegir 2 casetas que os parezcan TOP.<br />Elegir 1 caseta que mejoraríais.<br />Explicar el porqué usando ideas geométricas (forma, tamaño, organización…)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+      <odeBlockId>block-1777393407772-f1mvnshpg</odeBlockId>
+      <blockName>2. Adornos geométricos para la caseta.</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+          <odeBlockId>block-1777393407772-f1mvnshpg</odeBlockId>
+          <odeIdeviceId>idevice-1777393407771-o3qbnyfqc</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Figuras planas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Las figuras planas son todas aquellas formas que están en un plano, es decir, que tienen dos dimensiones: largo y ancho (pero no altura). Son como los dibujos que haces en una hoja: no tienen “volumen”, pero sí forma y tamaño.</p>
+<p>Aunque parezcan algo básico… están en todas partes.<br>En una mesa, en una señal de tráfico, en el suelo de una caseta… ¡y en vuestro diseño de feria!</p>
+
+<p><img src="{{context_path}}/content/resources/mceclip11.png"></p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Patrones geométricos</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Muchas veces nos encontramos con figuras geométricas que tienen una especial belleza artística. Se trata de patrones de figuras basadas en traslaciones y simetrías.</p>
+<p>En la siguiente figura observamos que se repiten las formas geométricas a derecha e izquierda de la imagen. Se tratan de figuras simétricas.</p>
+<p><img src="{{context_path}}/content/resources/mceclip9.png"></p>
+<p>La línea vertical trazada a continuación se llama eje de simetría de la figura, y divide a la figura en dos partes iguales.</p>
+<p><img src="{{context_path}}/content/resources/mceclip10.png"></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+      <odeBlockId>block-1777393817850-89h52i46d</odeBlockId>
+      <blockName>3. Vuestro primer diseño</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nb-px80pfr3n</odePageId>
+          <odeBlockId>block-1777393817850-89h52i46d</odeBlockId>
+          <odeIdeviceId>idevice-1777393817847-ltf1s92yi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En grupos de 5 personas, vais a trabajar en equipo para crear un primer diseño de vuestra caseta de feria.</p>
+<p>¿Qué tenéis que hacer?</p>
+<p>Elegir la forma base de la caseta (¿rectangular? ¿otra diferente?)<br />Dibujar un boceto sencillo en papel<br />Pensar cómo organizar el espacio (entrada, zona principal, distribución…)<br />Añadir algunas medidas aproximadas<br /> </p>
+<p><strong> Trabajo en equipo (importante):</strong></p>
+<p>- Todas las ideas se escuchan<br />- Decidís juntos el diseño final<br />- Nadie se queda sin participar</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777393817847-ltf1s92yi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En grupos de 5 personas, vais a trabajar en equipo para crear un primer diseño de vuestra caseta de feria.</p>\n<p>¿Qué tenéis que hacer?</p>\n<p>Elegir la forma base de la caseta (¿rectangular? ¿otra diferente?)<br />Dibujar un boceto sencillo en papel<br />Pensar cómo organizar el espacio (entrada, zona principal, distribución…)<br />Añadir algunas medidas aproximadas<br /> </p>\n<p><strong> Trabajo en equipo (importante):</strong></p>\n<p>- Todas las ideas se escuchan<br />- Decidís juntos el diseño final<br />- Nadie se queda sin participar</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7nc-inosjppp8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Diseño</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Diseño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Diseño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Diseño</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7nc-inosjppp8</odePageId>
+      <odeBlockId>block-1777394335498-b16ckgr1v</odeBlockId>
+      <blockName>1. Mucha geometría</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nc-inosjppp8</odePageId>
+          <odeBlockId>block-1777394335498-b16ckgr1v</odeBlockId>
+          <odeIdeviceId>idevice-1777394335496-ewoq92lp0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto utilizarás la Geometría para aprender a:<br /> 1. Figuras planas básicas<br />Utilizar cuadrados, rectángulos y otras figuras planas para calcular su área y perímetro, aplicándolo al diseño de tu caseta de feria.</p>
+<p> 2. Polígonos regulares<br />Trabajar con distintos polígonos regulares (triángulos, hexágonos, etc.) para comprender sus propiedades y usarlas en la creación de estructuras reales.</p>
+<p> 3. Figuras compuestas<br />Analizar y descomponer figuras compuestas o irregulares en formas más sencillas (rectángulos, triángulos…), para facilitar su estudio y cálculo.</p>
+<p> 4. La circunferencia<br />Identificar los elementos básicos de la circunferencia (radio, diámetro, centro…) y calcular su longitud y área en situaciones reales.</p>
+<p> 5. Elementos circulares en el diseño<br />Utilizar partes de la circunferencia (arcos, sectores circulares…) para dar un diseño más creativo y original a elementos de tu caseta.</p>
+<p> <br /> Reto final del proyecto<br />Aplicar todo lo aprendido para diseñar una caseta de feria funcional, creativa y bien organizada, utilizando la Geometría como herramienta principal.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777394335496-ewoq92lp0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto utilizarás la Geometría para aprender a:<br /> 1. Figuras planas básicas<br />Utilizar cuadrados, rectángulos y otras figuras planas para calcular su área y perímetro, aplicándolo al diseño de tu caseta de feria.</p>\n<p> 2. Polígonos regulares<br />Trabajar con distintos polígonos regulares (triángulos, hexágonos, etc.) para comprender sus propiedades y usarlas en la creación de estructuras reales.</p>\n<p> 3. Figuras compuestas<br />Analizar y descomponer figuras compuestas o irregulares en formas más sencillas (rectángulos, triángulos…), para facilitar su estudio y cálculo.</p>\n<p> 4. La circunferencia<br />Identificar los elementos básicos de la circunferencia (radio, diámetro, centro…) y calcular su longitud y área en situaciones reales.</p>\n<p> 5. Elementos circulares en el diseño<br />Utilizar partes de la circunferencia (arcos, sectores circulares…) para dar un diseño más creativo y original a elementos de tu caseta.</p>\n<p> <br /> Reto final del proyecto<br />Aplicar todo lo aprendido para diseñar una caseta de feria funcional, creativa y bien organizada, utilizando la Geometría como herramienta principal.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nc-inosjppp8</odePageId>
+      <odeBlockId>block-moirjlov-zooopuz9h</odeBlockId>
+      <blockName>2. No olvides de rellenar...</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nc-inosjppp8</odePageId>
+          <odeBlockId>block-moirjlov-zooopuz9h</odeBlockId>
+          <odeIdeviceId>idevice-moirjlov-of9d3wk4t</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><table class="exe-table" style="width: 89.2368%; height: 242px;"><caption></caption>
+<thead>
+<tr style="height: 70px;">
+<th style="width: 44.2427%; height: 70px;">Página del REA</th>
+<th style="width: 55.7986%; height: 70px;">Enlace a documento/s editable/s</th>
+</tr>
+</thead>
+<tbody>
+<tr style="height: 46px;">
+<td style="width: 44.2427%; height: 46px;"><span style="font-size: 14pt;">1. Así es mi caseta de feria.<br></span></td>
+<td style="width: 55.7986%; height: 46px;"><span style="color: #000000; font-size: 14pt;">Enlace al archivo "<a href="{{context_path}}/content/resources/Diario_de_Aprendizaje_1oESO.odt" download="Diario_de_Aprendizaje_1oESO.odt" target="_blank" style="color: #000000;" rel="noopener">Diario de aprendizaje</a>"</span></td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 44.2427%; height: 23px;"><span style="font-size: 14pt;">2. Empieza por la parcela.</span></td>
+<td style="width: 55.7986%; height: 23px;"><span style="color: #000000; font-size: 14pt;">Enlace al archivo "<a href="{{context_path}}/content/resources/ODT_MAT1ESO_REA06_PG6_ECOGNITIVAl.odt" download="ODT_MAT1ESO_REA06_PG6_ECOGNITIVAl.odt" target="_blank" style="color: #000000;" rel="noopener">Construcción de la información</a>"</span></td>
+</tr>
+<tr>
+<td style="width: 44.2427%;"><span style="font-size: 14pt;">3. Vente a mi caseta.</span></td>
+<td style="width: 55.7986%;"><span style="color: #000000; font-size: 14pt;">Enlace al archivo "<a href="{{context_path}}/content/resources/ODT_MAT1ESO_REA06_Comohasdesarrolladotulabor.odt" download="ODT_MAT1ESO_REA06_Comohasdesarrolladotulabor.odt" target="_blank" style="color: #000000;" rel="noopener">¿Cómo has desarrollado tu labor?</a>"<br></span></td>
+</tr>
+<tr>
+<td style="width: 44.2427%;"><span style="font-size: 14pt;">4. Vente a mi caseta.</span></td>
+<td style="width: 55.7986%;"><span style="color: #000000; font-size: 14pt;">Enlace al archivo "<a href="{{context_path}}/content/resources/ODT_MAT1ESO_REA0_PAG9_Nuestra_Caseta_01.odt" download="ODT_MAT1ESO_REA0_PAG9_Nuestra_Caseta_01.odt" target="_blank" rel="noopener">Nuestra caseta de feria</a>"</span></td>
+</tr>
+<tr>
+<td style="width: 44.2427%;"><span style="font-size: 14pt;">5. La feria con vuestras maquetas.</span></td>
+<td style="width: 55.7986%;"><span style="color: #000000; font-size: 14pt;">&nbsp;Enlace al archivo "<a href="{{context_path}}/content/resources/ODT_MAT1ESO_REA06_RubricaTrabajo.odt" download="ODT_MAT1ESO_REA06_RubricaTrabajo.odt" target="_blank" rel="noopener">Rúbrica para valorar el trabajo realizado</a>"</span></td>
+</tr>
+<tr>
+<td style="width: 44.2427%;"><span style="font-size: 14pt;">6. La feria con vuestras maquetas.</span></td>
+<td style="width: 55.7986%;"><span style="color: #000000; font-size: 14pt;">&nbsp;Enlace al archivo "<a href="{{context_path}}/content/resources/ODT_MAT1ESO_REA06_RubricaOral.odt" download="ODT_MAT1ESO_REA06_RubricaOral.odt" target="_blank" rel="noopener">Rúbrica para valorar la exposición oral</a>"</span></td>
+</tr>
+</tbody>
+</table></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>4</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nc-inosjppp8</odePageId>
+      <odeBlockId>block-1777394480954-sjqnk8ses</odeBlockId>
+      <blockName>¿Qué conoces sobre Euclides?</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nc-inosjppp8</odePageId>
+          <odeBlockId>block-1777394480954-sjqnk8ses</odeBlockId>
+          <odeIdeviceId>idevice-1777394480952-iu2x62egr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip12.png" /></p>
+<p></p>
+<p>Euclides fue un matemático griego que vivió hacia el año 300 a. C. en Alejandría. Su importancia es tan grande que, más de 2.000 años después, seguimos usando sus ideas para estudiar geometría en el instituto.</p>
+<p>A Euclides se le llama el “padre de la geometría”, pero no porque inventara todas las figuras que conoces, sino porque fue el primero en organizar la geometría como una ciencia lógica y ordenada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777394480952-iu2x62egr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip12.png\" /></p>\n<p></p>\n<p>Euclides fue un matemático griego que vivió hacia el año 300 a. C. en Alejandría. Su importancia es tan grande que, más de 2.000 años después, seguimos usando sus ideas para estudiar geometría en el instituto.</p>\n<p>A Euclides se le llama el “padre de la geometría”, pero no porque inventara todas las figuras que conoces, sino porque fue el primero en organizar la geometría como una ciencia lógica y ordenada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Vente a mi feria</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Vente a mi feria</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga este REA para modificarlo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Vente a mi feria</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+      <odeBlockId>block-1777450061907-6qalp7aqo</odeBlockId>
+      <blockName>1. La maqueta de mi caseta.</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+          <odeBlockId>block-1777450061907-6qalp7aqo</odeBlockId>
+          <odeIdeviceId>idevice-1777450061904-dfqu5gw0a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es el momento de dividirnos en grupos para diseñar nuestra caseta.</p>
+<p><br /></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.9192%;"><strong>Junta Directiva</strong></td>
+<td style="width: 49.9192%;">Nos dividiremos en grupos de 5, y cada grupo debe diseñar su caseta, anteriormente se describieron los roles que cada uno debe asumir.</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Nombre de la caseta </strong></td>
+<td style="width: 49.9192%;">La primera tarea es elegir un nombre para la caseta. Dicho nombre debe tener nombre que esté relacionado con las mates.</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Normas de la caseta</strong></td>
+<td style="width: 49.9192%;">El siguiente paso es establecer unas normas claras, las cuales los socios e invitados deben respetar.</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Diseño de la caseta </strong></td>
+<td style="width: 49.9192%;">
+<p>Toca elegir ahora la forma que tendrá nuestra caseta.</p>
+<p>Para ello, tendremos en cuenta las figuras planas vistas anteriormente.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Desarrollo plano de la maqueta</strong></td>
+<td style="width: 49.9192%;">Como vimos anteriormente, para construir la maqueta, es necesario realizar un desarrollo plano con las partes de la misma (suelo, paredes y techo).</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Construcción de la maqueta</strong></td>
+<td style="width: 49.9192%;">
+<p>Una vez obtenido el desarrollo plano, llega el momento de montar la maqueta.</p>
+<p><img src="{{context_path}}/content/resources/mceclip0_1.png" /></p>
+<p><br /></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Decoración de la caseta</strong></td>
+<td style="width: 49.9192%;">
+<p>Es hora de adornar nuestra caseta, para ello utilizaremos figuras geométricas planas.</p>
+<p>En dicha portada debe ir el nombre de la caseta.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9192%;"><strong>Documentación de la caseta</strong></td>
+<td style="width: 49.9192%;">
+<p>Para que la maqueta de nuestra caseta sea incluida en el recinto ferial deberá ir acompañada de un documento en el que se recojan:</p>
+<p>Nombre de la caseta y breve biografía del personaje elegido.<br />Miembros de la Junta Directiva.<br />Mediadas de la caseta.<br />Normas de uso de la maqueta (criterios de admisión, normas de vestimenta, horario de apertura, horario de cocina, normas de uso de las mesas,...) </p>
+<p><br /></p>
+<p>A continuación, tenemos el documento a rellenar: <a href="https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/PDF_MAT1ESO_REA0_PAG9_Nuestra_Caseta_01.pdf" title="Documentación de la caseta " target="_blank" rel="noopener">documentación de la caseta</a></p>
+<p><br /></p>
+<p><br /></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777450061904-dfqu5gw0a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es el momento de dividirnos en grupos para diseñar nuestra caseta.</p>\n<p><br /></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Junta Directiva</strong></td>\n<td style=\"width: 49.9192%;\">Nos dividiremos en grupos de 5, y cada grupo debe diseñar su caseta, anteriormente se describieron los roles que cada uno debe asumir.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Nombre de la caseta </strong></td>\n<td style=\"width: 49.9192%;\">La primera tarea es elegir un nombre para la caseta. Dicho nombre debe tener nombre que esté relacionado con las mates.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Normas de la caseta</strong></td>\n<td style=\"width: 49.9192%;\">El siguiente paso es establecer unas normas claras, las cuales los socios e invitados deben respetar.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Diseño de la caseta </strong></td>\n<td style=\"width: 49.9192%;\">\n<p>Toca elegir ahora la forma que tendrá nuestra caseta.</p>\n<p>Para ello, tendremos en cuenta las figuras planas vistas anteriormente.</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Desarrollo plano de la maqueta</strong></td>\n<td style=\"width: 49.9192%;\">Como vimos anteriormente, para construir la maqueta, es necesario realizar un desarrollo plano con las partes de la misma (suelo, paredes y techo).</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Construcción de la maqueta</strong></td>\n<td style=\"width: 49.9192%;\">\n<p>Una vez obtenido el desarrollo plano, llega el momento de montar la maqueta.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_1.png\" /></p>\n<p><br /></p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Decoración de la caseta</strong></td>\n<td style=\"width: 49.9192%;\">\n<p>Es hora de adornar nuestra caseta, para ello utilizaremos figuras geométricas planas.</p>\n<p>En dicha portada debe ir el nombre de la caseta.</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9192%;\"><strong>Documentación de la caseta</strong></td>\n<td style=\"width: 49.9192%;\">\n<p>Para que la maqueta de nuestra caseta sea incluida en el recinto ferial deberá ir acompañada de un documento en el que se recojan:</p>\n<p>Nombre de la caseta y breve biografía del personaje elegido.<br />Miembros de la Junta Directiva.<br />Mediadas de la caseta.<br />Normas de uso de la maqueta (criterios de admisión, normas de vestimenta, horario de apertura, horario de cocina, normas de uso de las mesas,...) </p>\n<p><br /></p>\n<p>A continuación, tenemos el documento a rellenar: <a href=\"https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/PDF_MAT1ESO_REA0_PAG9_Nuestra_Caseta_01.pdf\" title=\"Documentación de la caseta \" target=\"_blank\" rel=\"noopener\">documentación de la caseta</a></p>\n<p><br /></p>\n<p><br /></p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+      <odeBlockId>block-1777451506826-zqx78g5ch</odeBlockId>
+      <blockName>2. ¿Cómo has desarrollado tu labor?</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+          <odeBlockId>block-1777451506826-zqx78g5ch</odeBlockId>
+          <odeIdeviceId>idevice-1777451506824-b0xst39ma</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto habéis sacado vuestro lado más feriante pero, al mismo tiempo, la Junta Directiva ha necesitado trabajar duro para diseñar y construir la maqueta de la caseta, elegir un nombre, establecer unas normas,...</p>
+<p>Ahora toca reflexionar sobre tu implicación y esfuerzo. </p>
+<p>Para ello, deberás completar la siguiente tabla reflexionando sobre las dificultades y logros encontrados en el proceso.</p>
+<p></p>
+<table border="1" style="width: 100%; height: 558.001px;">
+<tbody>
+<tr style="height: 80.6667px;">
+<td style="width: 33.2777%; height: 80.6667px;">¿Qué has hecho bien? </td>
+<td style="width: 33.2777%; height: 80.6667px;">Expectativas</td>
+<td style="width: 33.2828%; height: 80.6667px;">¿Qué crees que podrías mejorar? </td>
+</tr>
+<tr style="height: 248.667px;">
+<td style="width: 33.2777%; height: 248.667px;"><br /></td>
+<td style="width: 33.2777%; height: 248.667px;"><strong>Selección del nombre de la caseta.</strong>  Habéis investigado hasta elegir una científica que represente el espíritu de los socios de vuestra caseta.</td>
+<td style="width: 33.2828%; height: 248.667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Biografía de la científica.</strong> Habéis elaborado una breve biografía que recoja los logros de vuestra científica</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Normas de la caseta.</strong> Habéis decidido y redactado con corrección las normas de uso de vuestra caseta.</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Selección del diseño.</strong> Habéis elegido el diseño de caseta que más se adapta a las idea que el decorador de la Junta Directiva tiene para vuestra caseta.</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Desarrollo plano de la maqueta.</strong> Recoge todas las partes de la maqueta. y se adapta a las dimensiones propuestas.</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Construcción de la maqueta.</strong> Partiendo del desarrollo plano habéis conseguido montar la maqueta, de forma que todas las piezas encajen entre sí.</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>Decoración de la caseta.</strong> Habéis decorado la maqueta siguiendo las indicaciones del decorador y atendiendo a la gama de colores y figuras geométricas seleccionadas.</td>
+<td style="width: 33.2828%; height: 32.6667px;"><br /></td>
+</tr>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2777%; height: 32.6667px;"><br /></td>
+<td style="width: 33.2777%; height: 32.6667px;"><strong>La Junta Directiva ha desarrollado correctamente su función</strong>. Los diferentes miembros de la Junta Directiva han sido responsables de sus funciones y colaborado con el resto de tareas</td>
+<td style="width: 33.2828%; height: 32.6667px;"></td>
+</tr>
+</tbody>
+</table>
+<p>Accede al archivo en pdf: <a href="https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/pdf_MAT1ESO_REA06_Comohasdesarrolladotulabor.pdf" title="¿Cómo has desarrollado tu labor? " target="_blank" rel="noopener">¿Cómo has desarrollado tu labor? </a></p>
+<p>No olvides imprimirlo, rellenarlo y guardarlo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777451506824-b0xst39ma","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto habéis sacado vuestro lado más feriante pero, al mismo tiempo, la Junta Directiva ha necesitado trabajar duro para diseñar y construir la maqueta de la caseta, elegir un nombre, establecer unas normas,...</p>\n<p>Ahora toca reflexionar sobre tu implicación y esfuerzo. </p>\n<p>Para ello, deberás completar la siguiente tabla reflexionando sobre las dificultades y logros encontrados en el proceso.</p>\n<p></p>\n<table border=\"1\" style=\"width: 100%; height: 558.001px;\">\n<tbody>\n<tr style=\"height: 80.6667px;\">\n<td style=\"width: 33.2777%; height: 80.6667px;\">¿Qué has hecho bien? </td>\n<td style=\"width: 33.2777%; height: 80.6667px;\">Expectativas</td>\n<td style=\"width: 33.2828%; height: 80.6667px;\">¿Qué crees que podrías mejorar? </td>\n</tr>\n<tr style=\"height: 248.667px;\">\n<td style=\"width: 33.2777%; height: 248.667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 248.667px;\"><strong>Selección del nombre de la caseta.</strong>  Habéis investigado hasta elegir una científica que represente el espíritu de los socios de vuestra caseta.</td>\n<td style=\"width: 33.2828%; height: 248.667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Biografía de la científica.</strong> Habéis elaborado una breve biografía que recoja los logros de vuestra científica</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Normas de la caseta.</strong> Habéis decidido y redactado con corrección las normas de uso de vuestra caseta.</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Selección del diseño.</strong> Habéis elegido el diseño de caseta que más se adapta a las idea que el decorador de la Junta Directiva tiene para vuestra caseta.</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Desarrollo plano de la maqueta.</strong> Recoge todas las partes de la maqueta. y se adapta a las dimensiones propuestas.</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Construcción de la maqueta.</strong> Partiendo del desarrollo plano habéis conseguido montar la maqueta, de forma que todas las piezas encajen entre sí.</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>Decoración de la caseta.</strong> Habéis decorado la maqueta siguiendo las indicaciones del decorador y atendiendo a la gama de colores y figuras geométricas seleccionadas.</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2777%; height: 32.6667px;\"><br /></td>\n<td style=\"width: 33.2777%; height: 32.6667px;\"><strong>La Junta Directiva ha desarrollado correctamente su función</strong>. Los diferentes miembros de la Junta Directiva han sido responsables de sus funciones y colaborado con el resto de tareas</td>\n<td style=\"width: 33.2828%; height: 32.6667px;\"></td>\n</tr>\n</tbody>\n</table>\n<p>Accede al archivo en pdf: <a href=\"https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/pdf_MAT1ESO_REA06_Comohasdesarrolladotulabor.pdf\" title=\"¿Cómo has desarrollado tu labor? \" target=\"_blank\" rel=\"noopener\">¿Cómo has desarrollado tu labor? </a></p>\n<p>No olvides imprimirlo, rellenarlo y guardarlo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+      <odeBlockId>block-1777452271541-7rfb66gzn</odeBlockId>
+      <blockName>3. ¡Se abren las puertas!</blockName>
+      <iconName>listen</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+          <odeBlockId>block-1777452271541-7rfb66gzn</odeBlockId>
+          <odeIdeviceId>idevice-1777452271540-oinfxvyxq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p> Después de todo el trabajo, vuestra caseta ya es una realidad: bien diseñada, con las medidas cuadradas y un estilo que puede destacar en todo el recinto.</p>
+<p>Pero ojo… aquí no gana solo la mejor caseta, gana la más conocida, porque podéis tener un diseño increíble, pero si nadie sabe que existe… es como si no estuviera. Y vosotros no habéis llegado hasta aquí para pasar desapercibidos. Ahora toca hacer ruido, llamar la atención y conseguir que todo el mundo quiera entrar en vuestra caseta nada más verla. Para ello, vuestra misión final será convertiros en auténticos publicistas y crear una infografía que promocione vuestra caseta: algo visual, claro, llamativo y con ese toque irresistible que haga pensar a cualquiera “tenemos que ir ahí sí o sí”. No olvidéis incluir información importante, un diseño que destaque y alguna oferta que enganche… porque una buena caseta no solo se construye, también se sabe vender.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/mceclip1_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777452271540-oinfxvyxq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p> Después de todo el trabajo, vuestra caseta ya es una realidad: bien diseñada, con las medidas cuadradas y un estilo que puede destacar en todo el recinto.</p>\n<p>Pero ojo… aquí no gana solo la mejor caseta, gana la más conocida, porque podéis tener un diseño increíble, pero si nadie sabe que existe… es como si no estuviera. Y vosotros no habéis llegado hasta aquí para pasar desapercibidos. Ahora toca hacer ruido, llamar la atención y conseguir que todo el mundo quiera entrar en vuestra caseta nada más verla. Para ello, vuestra misión final será convertiros en auténticos publicistas y crear una infografía que promocione vuestra caseta: algo visual, claro, llamativo y con ese toque irresistible que haga pensar a cualquiera “tenemos que ir ahí sí o sí”. No olvidéis incluir información importante, un diseño que destaque y alguna oferta que enganche… porque una buena caseta no solo se construye, también se sabe vender.</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1_1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+      <odeBlockId>block-1777452499832-9i3v2tt8z</odeBlockId>
+      <blockName>4. ¿Qué he aprendido?</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nd-o6i1v7ym5</odePageId>
+          <odeBlockId>block-1777452499832-9i3v2tt8z</odeBlockId>
+          <odeIdeviceId>idevice-1777452499831-gg20sj66r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este último paso te voy a proponer que pienses en qué ha sido lo más importante de todo lo que has aprendido para conseguir el reto que te proponíamos.</p>
+<p>Lo que descubras pensando en ello te servirá para cuando tengas que alcanzar retos parecidos en un futuro.</p>
+<p>Para un momento y completa el PASO 4, <a href="https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/Diario_de_Aprendizaje_1oESO_v5.pdf" title="">mi diario de aprendizaje</a>.</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777452499831-gg20sj66r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este último paso te voy a proponer que pienses en qué ha sido lo más importante de todo lo que has aprendido para conseguir el reto que te proponíamos.</p>\n<p>Lo que descubras pensando en ello te servirá para cuando tengas que alcanzar retos parecidos en un futuro.</p>\n<p>Para un momento y completa el PASO 4, <a href=\"https://edea.juntadeandalucia.es/bancorecursos/file/3d8fb22b-8020-48ee-bf0d-16ca0cc34b8d/1/Construye%20tu%20caseta%20de%20feria%20(zip).zip/Diario_de_Aprendizaje_1oESO_v5.pdf\" title=\"\">mi diario de aprendizaje</a>.</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7nf-qufrefvau</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Historial de versiones</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historial de versiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historial de versiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7nf-qufrefvau</odePageId>
+      <odeBlockId>block-moirjlov-r2j1vo8jx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7nf-qufrefvau</odePageId>
+          <odeBlockId>block-moirjlov-r2j1vo8jx</odeBlockId>
+          <odeIdeviceId>idevice-moirjlov-eu4vrgc7s</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><table border="0" style="height: 109px; width: 101.072%;" class="exe-table">
+<tbody>
+<tr style="height: 69px;">
+<td style="width: 14.3559%; height: 69px; background-color: #f4f4f4;">Elaborado por:</td>
+<td colspan="4" style="height: 69px; background-color: #f4f4f4; width: 53.294%;">
+<p style="text-align: left;">Servicio de Innovación Educativa de la Consejería de Educación de la Junta de Andalucía.</p>
+</td>
+</tr>
+<tr style="height: 20px;">
+<th style="width: 14.3559%; height: 40px; text-align: center;">&nbsp;Versión:</th>
+<td style="width: 10.7178%; height: 20px; text-align: center;">01</td>
+<td style="width: 19.2724%; height: 40px; text-align: center;"><strong>Fecha de publicación:</strong><strong><br></strong></td>
+<td style="width: 23.3038%; height: 20px; text-align: center;">Octubre</td>
+<td style="width: 32.35%; text-align: center;">Primera versión</td>
+</tr>
+<tr>
+<th style="width: 14.3559%; text-align: center;">Ana Belén Miguel Carmona</th>
+<td style="width: 10.7178%; text-align: center;">01</td>
+<td style="width: 19.2724%; text-align: center;"><strong>Fecha de publicación </strong></td>
+<td style="width: 23.3038%; text-align: center;">Abril&nbsp;</td>
+<td style="width: 32.35%; text-align: center;"><br></td>
+</tr>
+</tbody>
+</table></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-momoo7ng-8s7926alc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-momoo7ng-8s7926alc</odePageId>
+      <odeBlockId>block-moirjlow-s4s51ahna</odeBlockId>
+      <blockName>1. Autoría</blockName>
+      <iconName>udl_exp_tareagrupal</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7ng-8s7926alc</odePageId>
+          <odeBlockId>block-moirjlow-s4s51ahna</odeBlockId>
+          <odeIdeviceId>idevice-moirjlow-7tscm4vaz</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><h1 style="text-align: center;"><img src="{{context_path}}/content/resources/IMAGEN_PROMOCIONAL.jpg" alt="Imagen del Proyecto REA Andalucía" width="600" height="300" title="Proyecto REA Andalucía"></h1>
+<table class="exe-table" style="height: 505px;" width="1184"><caption></caption>
+<tbody>
+<tr style="height: 22px;">
+<th style="width: 387.598px; height: 22px;">
+<p>Título</p>
+</th>
+<td style="width: 725.449px; height: 22px;">Guía docente del recurso "Construye tu caseta de feria"</td>
+</tr>
+<tr style="height: 22px;">
+<th style="width: 387.598px; height: 22px;">
+<p>Descripción</p>
+</th>
+<td style="width: 725.449px; height: 22px;">En esta secuencia didáctica para alumnos de Primer Ciclo de Matemáticas de Educación Secundaria Obligatoria se vincula el proceso relacionado con la creación de una caseta de feria con la Geometría para el cálculo de áreas y perímetros de figuras planas.</td>
+</tr>
+<tr style="height: 45px;">
+<th style="width: 387.598px; height: 45px;">
+<p>Persona elaboradora de contenido</p>
+</th>
+<td style="width: 725.449px; height: 45px;">Diego Moreno Roldán</td>
+</tr>
+<tr style="height: 43px;">
+<th style="width: 387.598px; height: 43px;">
+<p>Persona elaboradora de contenido</p>
+</th>
+<td style="width: 725.449px; height: 43px;">Miguel Ángel Frías Gallardo</td>
+</tr>
+<tr style="height: 45px;">
+<th style="width: 387.598px; height: 45px;">Persona elaboradora de contenido</th>
+<td style="width: 725.449px; height: 45px;">Álvaro Molina Ayuso</td>
+</tr>
+<tr style="height: 45px;">
+<th style="width: 387.598px; height: 45px;">
+<p>Persona elaboradora de contenido</p>
+</th>
+<td style="width: 725.449px; height: 45px;">Gema Sánchez Gómez</td>
+</tr>
+<tr style="height: 22px;">
+<th style="width: 387.598px; height: 22px;">
+<p>Persona de soporte técnico</p>
+</th>
+<td style="width: 725.449px; height: 22px;">Encarnación Amaro Parrado</td>
+</tr>
+<tr style="height: 22px;">
+<th style="width: 387.598px; height: 22px;">
+<p>Persona coordinadora del ciclo</p>
+</th>
+<td style="width: 725.449px; height: 22px;">José Joaquín Yelo Carrasco</td>
+</tr>
+<tr>
+<th style="width: 387.598px;">
+<p>Persona coordinadora de la materia</p>
+</th>
+<td style="width: 725.449px;">Juan Francisco Romero del Castillo</td>
+</tr>
+<tr style="height: 45px;">
+<th style="width: 387.598px; height: 45px;">
+<p>Organización</p>
+</th>
+<td style="width: 725.449px; height: 45px;">Dirección General de Formación del Profesorado e Innovación Educativa. Consejería de Educación y Deporte. Junta de Andalucía.</td>
+</tr>
+<tr style="height: 45px;">
+<th style="width: 387.598px; height: 45px;">
+<p>Licencia</p>
+</th>
+<td style="width: 725.449px; height: 45px;"><a rel="license noopener" href="http://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>
+<p style="text-align: right;"><img src="{{context_path}}/content/resources/LOGO_ANDALUCIA_SE_MUEVE.jpg" alt="Logo Andalucía se mueve con Europa" width="299" height="79" title="Logo Andalucía se mueve con Europa"></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7ng-8s7926alc</odePageId>
+      <odeBlockId>block-moirjlow-diym49q37</odeBlockId>
+      <blockName>2. Créditos de los recursos externos</blockName>
+      <iconName>udl_rep_galeria</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7ng-8s7926alc</odePageId>
+          <odeBlockId>block-moirjlow-diym49q37</odeBlockId>
+          <odeIdeviceId>idevice-moirjlow-c03tmx9vi</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><div class="exe-layout-3-cols exe-clear">
+<figure class="exe-figure exe-image license-CC-BY-NC-SA" style="width: 200px; text-align: center;"><img src="{{context_path}}/content/resources/Matematicas_1-2-3_ESO.png" alt="La imagen muestra la portada de la guía docente de  matemáticas de 1º, 2º y 3º ESO" title="Portada Guía Docente  Matemáticas 1,2,3 ESO" width="200" height="100" hspace="auto">
+<figcaption class="figcaption"><span style="font-size: 10pt;"><span class="author">Elaboración propia</span>. <span class="title"><em>Portada Guía Docente</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/?lang=es" rel="license nofollow noopener" target="_blank" title="Creative Commons BY-NC-SA">CC BY-NC-SA</a><span class="sep">)</span></span></span></figcaption>
+</figure>
+</div></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-momoo7ng-8s7926alc</odePageId>
+      <odeBlockId>block-1777453150449-y3950nwgd</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-momoo7ng-8s7926alc</odePageId>
+          <odeBlockId>block-1777453150449-y3950nwgd</odeBlockId>
+          <odeIdeviceId>idevice-1777453150446-y01o6xz0z</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Guía docente de Contruye tu caseta de feria</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">En esta secuencia didáctica para alumnos de Primer Ciclo de Matemáticas de Educación Secundaria Obligatoria se vincula el proceso relacionado con la creación de una caseta de feria con la Geometría para el cálculo de áreas y perímetros de figuras planas.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Dirección General de Formación del Profesorado e Innovación Educativa. Consejería de Educación y Deporte. Junta de Andalucía.</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
